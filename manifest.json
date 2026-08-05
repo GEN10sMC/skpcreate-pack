@@ -6,673 +6,673 @@
   "files": [
     {
       "path": "mods/CBCmoreshells-1.2.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/CBCmoreshells-1.2.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/CBCmoreshells-1.2.2.jar",
       "sha1": "5b271c0ca5dba70c850c44e024a8fdb044411ebb",
       "size": 2069241
     },
     {
       "path": "mods/Controlling-neoforge-1.21.1-19.0.5.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/Controlling-neoforge-1.21.1-19.0.5.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/Controlling-neoforge-1.21.1-19.0.5.jar",
       "sha1": "8a34424fc1428778be2fdbfa4da67b21b70bcbfe",
       "size": 77555
     },
     {
       "path": "mods/CreateCyberGoggles-1.21.1-8.2.1-NeoForge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/CreateCyberGoggles-1.21.1-8.2.1-NeoForge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/CreateCyberGoggles-1.21.1-8.2.1-NeoForge.jar",
       "sha1": "7cff772bb8cb2f4f6b8307cfbb555b74e736ff1b",
       "size": 614860
     },
     {
       "path": "mods/CreateFastSchematicCannon-1.4.1-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/CreateFastSchematicCannon-1.4.1-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/CreateFastSchematicCannon-1.4.1-neoforge-1.21.1.jar",
       "sha1": "c9a7d099468adf6a011c4ce33fca62e1391b8c40",
       "size": 74294
     },
     {
       "path": "mods/CreateLazyTick-2.5.15-6.0.x-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/CreateLazyTick-2.5.15-6.0.x-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/CreateLazyTick-2.5.15-6.0.x-neoforge-1.21.1.jar",
       "sha1": "3fdaf92ba9656487815e9d13beba57804f87986b",
       "size": 468339
     },
     {
       "path": "mods/DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar",
       "sha1": "df25e8cfe06917963778723a1d9a60610dd21bec",
       "size": 30207268
     },
     {
       "path": "mods/FarmersDelight-1.21.1-1.3.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/FarmersDelight-1.21.1-1.3.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/FarmersDelight-1.21.1-1.3.2.jar",
       "sha1": "bf7e7dede99e832de20e191b1f6c11f7a9b9a622",
       "size": 3163042
     },
     {
       "path": "mods/Geophilic v3.6.mod.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/Geophilic v3.6.mod.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/Geophilic v3.6.mod.jar",
       "sha1": "1eb1700a02ebeab1bf1f3004abd4a02263495d25",
       "size": 906446
     },
     {
       "path": "mods/LocatorBar-neoforge-1.2.1+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/LocatorBar-neoforge-1.2.1+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/LocatorBar-neoforge-1.2.1+1.21.1.jar",
       "sha1": "cbc6594b61ca8940b3e1d299496d7cb9f6d2d268",
       "size": 164009
     },
     {
       "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
       "size": 73938
     },
     {
       "path": "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
       "sha1": "9edfc7861277ff661141304dc8216f83eacdd9af",
       "size": 306668
     },
     {
       "path": "mods/NoChatRestrictions-NeoForge-MC1.21.11-v1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/NoChatRestrictions-NeoForge-MC1.21.11-v1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/NoChatRestrictions-NeoForge-MC1.21.11-v1.0.0.jar",
       "sha1": "9e564afb3c2e69fecf401f54f51f4bce335aea28",
       "size": 9116
     },
     {
       "path": "mods/Paxi-1.21.1-NeoForge-5.1.3.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/Paxi-1.21.1-NeoForge-5.1.3.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/Paxi-1.21.1-NeoForge-5.1.3.jar",
       "sha1": "7140974a26a2cd79cdc7b85ab4e834916eacc7f1",
       "size": 102980
     },
     {
       "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/Searchables-neoforge-1.21.1-1.0.2.jar",
       "sha1": "5b8a0b43a474c066371b2e16f9bfb88622552a74",
       "size": 77326
     },
     {
       "path": "mods/YungsApi-1.21.1-NeoForge-5.1.6.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/YungsApi-1.21.1-NeoForge-5.1.6.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/YungsApi-1.21.1-NeoForge-5.1.6.jar",
       "sha1": "e1c394779fb9e038e4f7a1b4558d0432607d263b",
       "size": 388678
     },
     {
       "path": "mods/aerocopycats-1.1.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/aerocopycats-1.1.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/aerocopycats-1.1.1.jar",
       "sha1": "3a93862421d0a8cdae1e3a3d7f0d4bd01e049007",
       "size": 14702
     },
     {
       "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/appleskin-neoforge-mc1.21-3.0.9.jar",
       "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
       "size": 75804
     },
     {
       "path": "mods/architectury-13.0.11-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/architectury-13.0.11-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/architectury-13.0.11-neoforge.jar",
       "sha1": "008656a0702801174b8ec245ed7aad1921d6e9f1",
       "size": 584734
     },
     {
       "path": "mods/balm-neoforge-1.21.1-21.0.63.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/balm-neoforge-1.21.1-21.0.63.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/balm-neoforge-1.21.1-21.0.63.jar",
       "sha1": "f0b85246a422373cc724affeaedbe2c08e88d67f",
       "size": 782380
     },
     {
       "path": "mods/blueprint-1.21.1-8.1.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/blueprint-1.21.1-8.1.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/blueprint-1.21.1-8.1.1.jar",
       "sha1": "afe7842dbb10435917e5fb576be21883aaeba6f2",
       "size": 1202822
     },
     {
       "path": "mods/bobby_reneoforged-5.2.4-0.3+mc1.21.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/bobby_reneoforged-5.2.4-0.3+mc1.21.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/bobby_reneoforged-5.2.4-0.3+mc1.21.jar",
       "sha1": "bbcd02b41d4615c5f868b07e50d87e4702883871",
       "size": 1199084
     },
     {
       "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.116.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.116.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.116.jar",
       "sha1": "ed43c962c5162ffc660e61329a65ad6a46da1884",
       "size": 3662294
     },
     {
       "path": "mods/chloride-NEOFORGE-mc1.21.1-v1.8.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/chloride-NEOFORGE-mc1.21.1-v1.8.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/chloride-NEOFORGE-mc1.21.1-v1.8.1.jar",
       "sha1": "50454011525e2862678b15d94484fd32a5a54dfb",
       "size": 527889
     },
     {
       "path": "mods/clientcrafting-1.21-2.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/clientcrafting-1.21-2.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/clientcrafting-1.21-2.1.jar",
       "sha1": "ed816decf1ce06bd17b3a446b4fddd33b07ace40",
       "size": 7144
     },
     {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/cloth-config-15.0.140-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/cloth-config-15.0.140-neoforge.jar",
       "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
       "size": 1163890
     },
     {
       "path": "mods/colorwheel-neoforge-1.2.9+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/colorwheel-neoforge-1.2.9+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/colorwheel-neoforge-1.2.9+mc1.21.1.jar",
       "sha1": "33f3f4976755d0b315d3853f2e2aad38e11825c2",
       "size": 398004
     },
     {
       "path": "mods/connector-2.0.0-beta.15+1.21.1-full.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/connector-2.0.0-beta.15+1.21.1-full.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/connector-2.0.0-beta.15+1.21.1-full.jar",
       "sha1": "3ca84be625bb792f796dd50963d4d21842370893",
       "size": 4527056
     },
     {
       "path": "mods/copycats-3.0.4+mc.1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/copycats-3.0.4+mc.1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/copycats-3.0.4+mc.1.21.1-neoforge.jar",
       "sha1": "6a11d5806bcf521e08faba1ee6ef5f31af55ca0f",
       "size": 1791747
     },
     {
       "path": "mods/corpse-neoforge-1.21.1-1.1.13.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/corpse-neoforge-1.21.1-1.1.13.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/corpse-neoforge-1.21.1-1.1.13.jar",
       "sha1": "a735362c4e5ef705956f1fcbac01fb9f1aae5b8e",
       "size": 253694
     },
     {
       "path": "mods/cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
       "sha1": "5f1e699cd0888b857ec63f01adaeb3571848bfea",
       "size": 92722
     },
     {
       "path": "mods/cosmeticcorpsecompat-1.21.1-NeoForge-4.0.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/cosmeticcorpsecompat-1.21.1-NeoForge-4.0.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/cosmeticcorpsecompat-1.21.1-NeoForge-4.0.1.jar",
       "sha1": "6cbec8cac431daaa347a8ac898d2a05dd66bea5a",
       "size": 8329
     },
     {
       "path": "mods/crashexploitfixer-neoforge-2.0.0+1.21.4.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/crashexploitfixer-neoforge-2.0.0+1.21.4.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/crashexploitfixer-neoforge-2.0.0+1.21.4.jar",
       "sha1": "b5d3f1a493b82ad56808358a39a4b1162d605829",
       "size": 694835
     },
     {
       "path": "mods/crashutilities-9.0.4.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/crashutilities-9.0.4.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/crashutilities-9.0.4.jar",
       "sha1": "5117a448b0611f60fbe743a4a631e431dd31740e",
       "size": 225310
     },
     {
       "path": "mods/create-1.21.1-6.0.10.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/create-1.21.1-6.0.10.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/create-1.21.1-6.0.10.jar",
       "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
       "size": 19123767
     },
     {
       "path": "mods/create-access-denied-0.0.4+c6.0.10.mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/create-access-denied-0.0.4+c6.0.10.mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/create-access-denied-0.0.4+c6.0.10.mc1.21.1.jar",
       "sha1": "73f9956e6be9261ab61be81a647ba5030d877bc8",
       "size": 91053
     },
     {
       "path": "mods/create-aeronautics-bundled-1.21.1-1.3.0.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/create-aeronautics-bundled-1.21.1-1.3.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/create-aeronautics-bundled-1.21.1-1.3.0.jar",
       "sha1": "a2b08963ebc9f331f52c626aebcd65013e100d69",
       "size": 33120013
     },
     {
       "path": "mods/create-gunsmithing-1.21.1-1.4.9.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/create-gunsmithing-1.21.1-1.4.9.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/create-gunsmithing-1.21.1-1.4.9.jar",
       "sha1": "b93931be985419f5ac021116e8fd166ce62e92de",
       "size": 1819221
     },
     {
       "path": "mods/create_connected-1.3.2-mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/create_connected-1.3.2-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/create_connected-1.3.2-mc1.21.1.jar",
       "sha1": "920de05b13c32fe1417d0aec0615057aa480cc8d",
       "size": 6779410
     },
     {
       "path": "mods/create_generators-1.2.5-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/create_generators-1.2.5-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/create_generators-1.2.5-neoforge-1.21.1.jar",
       "sha1": "8aa74f352530af34cd5e2d88f27349bb828fbe20",
       "size": 215204
     },
     {
       "path": "mods/create_jetpack-forge-5.1.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/create_jetpack-forge-5.1.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/create_jetpack-forge-5.1.2.jar",
       "sha1": "70b9f0f5464abea074416f10ab7745a6e732f9ba",
       "size": 481239
     },
     {
       "path": "mods/create_netherless-2.0.0-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/create_netherless-2.0.0-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/create_netherless-2.0.0-1.21.1.jar",
       "sha1": "2d3499b77c8bcbe8c7a301750271c3d2a0b35cbe",
       "size": 30883
     },
     {
       "path": "mods/create_radar-0.4.9.4-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/create_radar-0.4.9.4-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/create_radar-0.4.9.4-1.21.1.jar",
       "sha1": "9726fced4bf86c9e2c0ea09b35bc39ed3ac007b6",
       "size": 2990812
     },
     {
       "path": "mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
       "sha1": "ed0ff71df9bfe3b66b97c51a2834031084300a65",
       "size": 235239
     },
     {
       "path": "mods/createbetterfps-1.21.1-1.1.4.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/createbetterfps-1.21.1-1.1.4.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/createbetterfps-1.21.1-1.1.4.jar",
       "sha1": "c594e20659b73a67bd0b0c2de45b29b78a2eb160",
       "size": 26547
     },
     {
       "path": "mods/createbigcannons-5.11.7+mc.1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/createbigcannons-5.11.7+mc.1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/createbigcannons-5.11.7+mc.1.21.1.jar",
       "sha1": "c90ee0b2142e2c58d233e150cb3a24c7cb07eb2d",
       "size": 3771506
     },
     {
       "path": "mods/createcardboardthings-1.21.1-1.0.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/createcardboardthings-1.21.1-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/createcardboardthings-1.21.1-1.0.2.jar",
       "sha1": "dae47cbe85b0358b633a605cd2d0d50d8c653ed5",
       "size": 55863
     },
     {
       "path": "mods/createfood-neoforge-1.21.1-2.6.0.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/createfood-neoforge-1.21.1-2.6.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/createfood-neoforge-1.21.1-2.6.0.jar",
       "sha1": "3f38d35242974e17fc0fb93c3502cb7956ae1a9a",
       "size": 9032984
     },
     {
       "path": "mods/createrailgrinding-1.2.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/createrailgrinding-1.2.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/createrailgrinding-1.2.1.jar",
       "sha1": "fde28f028a98798418ce4b7b8d040d2255012d7f",
       "size": 877593
     },
     {
       "path": "mods/createschematicchecker-1.21.27-6.0-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/createschematicchecker-1.21.27-6.0-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/createschematicchecker-1.21.27-6.0-neoforge-1.21.1.jar",
       "sha1": "cf316e2a04634d21523297d0bfc59cd89c67e492",
       "size": 329543
     },
     {
       "path": "mods/createschematichelper-neoforge-mc1.21.1-2.0.3.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/createschematichelper-neoforge-mc1.21.1-2.0.3.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/createschematichelper-neoforge-mc1.21.1-2.0.3.jar",
       "sha1": "c3b3ad40fe80b6f5afe3de5f430a682b48f30e5f",
       "size": 49100
     },
     {
       "path": "mods/cupboard-1.21.1-3.9.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/cupboard-1.21.1-3.9.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/cupboard-1.21.1-3.9.jar",
       "sha1": "39952f4de65df780cf68ab0fd2f3d44a53d855f2",
       "size": 28829
     },
     {
       "path": "mods/defaultoptions-neoforge-1.21.1-21.1.8.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/defaultoptions-neoforge-1.21.1-21.1.8.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/defaultoptions-neoforge-1.21.1-21.1.8.jar",
       "sha1": "d682687ec41236092c5206a21e2ed34bdb7f6b79",
       "size": 105507
     },
     {
       "path": "mods/dimworldborder-1.21.1-1.1.1-universal.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/dimworldborder-1.21.1-1.1.1-universal.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/dimworldborder-1.21.1-1.1.1-universal.jar",
       "sha1": "fda25f75c293c204de0161b38853ec730a846726",
       "size": 283311
     },
     {
       "path": "mods/disable-dimensions-0.9.0+mod.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/disable-dimensions-0.9.0+mod.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/disable-dimensions-0.9.0+mod.jar",
       "sha1": "b30373139ad6531dc4e82a93eca443df2692ab82",
       "size": 256060
     },
     {
       "path": "mods/disconnect-packet-fix-neoforge-2.0.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/disconnect-packet-fix-neoforge-2.0.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/disconnect-packet-fix-neoforge-2.0.1.jar",
       "sha1": "3b80e1d4be245787eecf811ff87a2afffbedc886",
       "size": 8231
     },
     {
       "path": "mods/displaydelight-1.6.0.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/displaydelight-1.6.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/displaydelight-1.6.0.jar",
       "sha1": "a53384fc7e66b1ed25f34fe8b168ba8174b69b2f",
       "size": 1050007
     },
     {
       "path": "mods/ears-neoforge-1.21-1.4.7.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/ears-neoforge-1.21-1.4.7.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/ears-neoforge-1.21-1.4.7.jar",
       "sha1": "d0a3ffe1cdfcf9dcd8d639fb929ffee1f7e140bf",
       "size": 162004
     },
     {
       "path": "mods/easy-villagers-neoforge-1.21.1-1.1.42.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/easy-villagers-neoforge-1.21.1-1.1.42.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/easy-villagers-neoforge-1.21.1-1.1.42.jar",
       "sha1": "5aed99e98bd9cb5a4d3e1ab84b0aa7f590b3a17f",
       "size": 456699
     },
     {
       "path": "mods/emberstextapi-neoforge-1.21.1-3.0.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/emberstextapi-neoforge-1.21.1-3.0.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/emberstextapi-neoforge-1.21.1-3.0.2.jar",
       "sha1": "98a7402db9ac4998ced35c2d5a744ac893cb0506",
       "size": 1299307
     },
     {
       "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/emi-1.1.24+1.21.1+neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/emi-1.1.24+1.21.1+neoforge.jar",
       "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
       "size": 1111538
     },
     {
       "path": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
       "sha1": "1228c7597c4b6cbaec10a090f9b5b471ca9042d4",
       "size": 861829
     },
     {
       "path": "mods/enhancedai-4.2.1.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/enhancedai-4.2.1.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/enhancedai-4.2.1.1.jar",
       "sha1": "883672958c032446c8958abd71234121db520d11",
       "size": 1384859
     },
     {
       "path": "mods/ferritecore-7.0.3-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/ferritecore-7.0.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/ferritecore-7.0.3-neoforge.jar",
       "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
       "size": 121559
     },
     {
       "path": "mods/figura-0.1.6+1.21.1-neoforge-mc.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/figura-0.1.6+1.21.1-neoforge-mc.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/figura-0.1.6+1.21.1-neoforge-mc.jar",
       "sha1": "8405ee52683307711961db8623201240f240f82e",
       "size": 2253181
     },
     {
       "path": "mods/figuraextrabone-0.0.3-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/figuraextrabone-0.0.3-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/figuraextrabone-0.0.3-neoforge-1.21.1.jar",
       "sha1": "f0ec25a2d8aaa8e7a440da6398855d24447bcc5b",
       "size": 34988
     },
     {
       "path": "mods/forgified-fabric-api-0.116.14+2.3.0+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/forgified-fabric-api-0.116.14+2.3.0+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/forgified-fabric-api-0.116.14+2.3.0+1.21.1.jar",
       "sha1": "f03504497d29c72a4a7747515d7aa06bbc78c93d",
       "size": 5592346
     },
     {
       "path": "mods/freecam-neoforge-1.3.0+mc1.21.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/freecam-neoforge-1.3.0+mc1.21.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/freecam-neoforge-1.3.0+mc1.21.jar",
       "sha1": "428eee42f39e6f4c36a3fed2fc127ee9cbd5fa0c",
       "size": 1137632
     },
     {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/geckolib-neoforge-1.21.1-4.9.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/geckolib-neoforge-1.21.1-4.9.2.jar",
       "sha1": "14c64013cadee7d28f3685f94350f9a4d2ec6d86",
       "size": 630584
     },
     {
       "path": "mods/insanelib-2.4.21.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/insanelib-2.4.21.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/insanelib-2.4.21.2.jar",
       "sha1": "8977d9ba0a8a8d6786441d2ef9341331d6f8ad5c",
       "size": 1167634
     },
     {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
       "size": 2540723
     },
     {
       "path": "mods/jei-1.21.1-neoforge-19.42.0.385.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/jei-1.21.1-neoforge-19.42.0.385.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/jei-1.21.1-neoforge-19.42.0.385.jar",
       "sha1": "665c00d9e58e8b87dc4da84f4da515b3819a456b",
       "size": 1639573
     },
     {
       "path": "mods/kotlinforforge-5.12.0-all.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/kotlinforforge-5.12.0-all.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/kotlinforforge-5.12.0-all.jar",
       "sha1": "d10d062caf1aad9aec82d7852f2fee1781735c1f",
       "size": 7279264
     },
     {
       "path": "mods/kubejs-create-neoforge-2101.3.1-build.18.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/kubejs-create-neoforge-2101.3.1-build.18.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/kubejs-create-neoforge-2101.3.1-build.18.jar",
       "sha1": "f54d9ff53909771d27e4d9d135c3707cd5d5f855",
       "size": 38629
     },
     {
       "path": "mods/kubejs-neoforge-2101.7.2-build.368.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/kubejs-neoforge-2101.7.2-build.368.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/kubejs-neoforge-2101.7.2-build.368.jar",
       "sha1": "edf131afd474151afe076ea975ce5fec5a206ad8",
       "size": 2281720
     },
     {
       "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
       "sha1": "97212e45c963730bbfc7c44780df99317814c21b",
       "size": 774220
     },
     {
       "path": "mods/modernfix-neoforge-5.27.20+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/modernfix-neoforge-5.27.20+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/modernfix-neoforge-5.27.20+mc1.21.1.jar",
       "sha1": "bc1a70e72e7dba8a3ff41404765fdd03a7ac6575",
       "size": 599474
     },
     {
       "path": "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/netherportalfix-neoforge-1.21.1-21.1.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/netherportalfix-neoforge-1.21.1-21.1.1.jar",
       "sha1": "9f1ba483216aebce1ee6185601231158684f5de8",
       "size": 211972
     },
     {
       "path": "mods/nomobfarm-neoforge-1.6.7.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/nomobfarm-neoforge-1.6.7.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/nomobfarm-neoforge-1.6.7.jar",
       "sha1": "930d655ba6046f30132b4e3ab4d6dc0a9521e7a1",
       "size": 39284
     },
     {
       "path": "mods/ntgl-1.21.1-3.1.8.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/ntgl-1.21.1-3.1.8.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/ntgl-1.21.1-3.1.8.jar",
       "sha1": "018915df31f7127fd5cbb75a40ce86f811b4853b",
       "size": 3966979
     },
     {
       "path": "mods/personality-1.21.1-5.0.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/personality-1.21.1-5.0.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/personality-1.21.1-5.0.2.jar",
       "sha1": "37e37dbb2ad16e1a4d2c3a8ca38ca3791c479511",
       "size": 317587
     },
     {
       "path": "mods/plasmovoice-neoforge-1.21.1-2.1.13.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/plasmovoice-neoforge-1.21.1-2.1.13.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/plasmovoice-neoforge-1.21.1-2.1.13.jar",
       "sha1": "23d0b4fea0ba844c0a19e9c0ad1bb7d2c5acf078",
       "size": 12304232
     },
     {
       "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
       "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
       "size": 203149
     },
     {
       "path": "mods/poopsky-1.21.1-2.0.1-hotfix.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/poopsky-1.21.1-2.0.1-hotfix.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/poopsky-1.21.1-2.0.1-hotfix.jar",
       "sha1": "4361fbb43852f7d510a6404626752fabca7b58a0",
       "size": 7613892
     },
     {
       "path": "mods/questlog-neoforge-1.21.1-3.3.0.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/questlog-neoforge-1.21.1-3.3.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/questlog-neoforge-1.21.1-3.3.0.jar",
       "sha1": "50694d5d92dd21d779c60512c710ec381957959d",
       "size": 504445
     },
     {
       "path": "mods/ragdoll_reactions-1.21.1-0.7.0.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/ragdoll_reactions-1.21.1-0.7.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/ragdoll_reactions-1.21.1-0.7.0.jar",
       "sha1": "60fd4e9695b4cc3055ef728dc1023f0a335cfc32",
       "size": 226506
     },
     {
       "path": "mods/reeses-sodium-options-neoforge-2.2.3+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/reeses-sodium-options-neoforge-2.2.3+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/reeses-sodium-options-neoforge-2.2.3+mc1.21.1.jar",
       "sha1": "904f815b1f5c48703c354d432fcbc3531022337f",
       "size": 260876
     },
     {
       "path": "mods/reliable_advancements-neoforge-1.21.1-4.0.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/reliable_advancements-neoforge-1.21.1-4.0.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/reliable_advancements-neoforge-1.21.1-4.0.2.jar",
       "sha1": "ca447de57685f22b00e419408c045659b90616b9",
       "size": 201130
     },
     {
       "path": "mods/reliable_recipes-neoforge-1.21.1-3.1.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/reliable_recipes-neoforge-1.21.1-3.1.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/reliable_recipes-neoforge-1.21.1-3.1.2.jar",
       "sha1": "91eed9991e3434bc506d549474ddc07ae6f073fc",
       "size": 125106
     },
     {
       "path": "mods/reliable_recount-neoforge-1.21.1-2.0.3.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/reliable_recount-neoforge-1.21.1-2.0.3.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/reliable_recount-neoforge-1.21.1-2.0.3.jar",
       "sha1": "b3535e65a2906bd5ff1709765749a641b5f12e08",
       "size": 49785
     },
     {
       "path": "mods/reliable_remover-neoforge-1.21.1-2.10.8.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/reliable_remover-neoforge-1.21.1-2.10.8.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/reliable_remover-neoforge-1.21.1-2.10.8.jar",
       "sha1": "ef9e7480c03dc24d3d38c5f4fdb043b205ed4f2a",
       "size": 117958
     },
     {
       "path": "mods/rhino-2101.2.8-build.91.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/rhino-2101.2.8-build.91.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/rhino-2101.2.8-build.91.jar",
       "sha1": "56eab1d464ed0811c64040c64bd047df5cbc3aad",
       "size": 980936
     },
     {
       "path": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
       "sha1": "ec2e4996f8bee8714173e603e379fef8a6901765",
       "size": 76369
     },
     {
       "path": "mods/sable-neoforge-1.21.1-2.0.3.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/sable-neoforge-1.21.1-2.0.3.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/sable-neoforge-1.21.1-2.0.3.jar",
       "sha1": "f3ba9a497122ba29d9e94ebe6f9a3a3aaa5fa756",
       "size": 12889000
     },
     {
       "path": "mods/sable_player_ragdoll-1.21.1-0.7.5.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/sable_player_ragdoll-1.21.1-0.7.5.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/sable_player_ragdoll-1.21.1-0.7.5.jar",
       "sha1": "114a953a830673ebfe2af154f5a1ce535fc4d90c",
       "size": 1466748
     },
     {
       "path": "mods/sable_xaero_bridge-0.1.11.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/sable_xaero_bridge-0.1.11.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/sable_xaero_bridge-0.1.11.jar",
       "sha1": "a9aa4658dadf3c7ea6c1bcbfd53e001567682611",
       "size": 577977
     },
     {
       "path": "mods/sablecleanup-0.3.0.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/sablecleanup-0.3.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/sablecleanup-0.3.0.jar",
       "sha1": "b6321c5c969e18a528b00fe51dec72d77b528681",
       "size": 168719
     },
     {
       "path": "mods/servercore-neoforge-1.5.19+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/servercore-neoforge-1.5.19+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/servercore-neoforge-1.5.19+1.21.1.jar",
       "sha1": "62ce692654e09271b5c55cbb3a1ef7606d067132",
       "size": 1462674
     },
     {
       "path": "mods/smoothmovement-1.21.1-2.7.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/smoothmovement-1.21.1-2.7.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/smoothmovement-1.21.1-2.7.jar",
       "sha1": "9b2085e5c0ad10aa07bc145e6c0081f407db97b3",
       "size": 41517
     },
     {
       "path": "mods/sodium-neoforge-0.8.12+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/sodium-neoforge-0.8.12+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/sodium-neoforge-0.8.12+mc1.21.1.jar",
       "sha1": "762251ab3d6825d5accfd89c3f02f1145376105e",
       "size": 1291418
     },
     {
       "path": "mods/sophisticatedbackpacks-1.21.1-3.25.73.2020.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/sophisticatedbackpacks-1.21.1-3.25.73.2020.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/sophisticatedbackpacks-1.21.1-3.25.73.2020.jar",
       "sha1": "8feb5e6ee6982b5f16aacf57d2a1b80961b4ed2b",
       "size": 1144239
     },
     {
       "path": "mods/sophisticatedbackpackscreateintegration-1.21.1-0.1.8.134.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/sophisticatedbackpackscreateintegration-1.21.1-0.1.8.134.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/sophisticatedbackpackscreateintegration-1.21.1-0.1.8.134.jar",
       "sha1": "0896d95a20a799c130a665c4ca16778aa6a9a355",
       "size": 82627
     },
     {
       "path": "mods/sophisticatedcore-1.21.1-1.4.80.2194.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/sophisticatedcore-1.21.1-1.4.80.2194.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/sophisticatedcore-1.21.1-1.4.80.2194.jar",
       "sha1": "546e3fd7b46e4779390251b5dae28953557906d0",
       "size": 1673669
     },
     {
       "path": "mods/spark-1.10.124-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/spark-1.10.124-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/spark-1.10.124-neoforge.jar",
       "sha1": "9430cc2ab64ff89d698be593769fb9f9ee4efae6",
       "size": 3642581
     },
     {
       "path": "mods/tinymobfarm-1.5.2-1.21-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/tinymobfarm-1.5.2-1.21-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/tinymobfarm-1.5.2-1.21-neoforge.jar",
       "sha1": "588558d6d5bef52eb2325ac7eea6c5c318a8929c",
       "size": 87224
     },
     {
       "path": "mods/uilib-9.0.0-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/uilib-9.0.0-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/uilib-9.0.0-neoforge.jar",
       "sha1": "c9b9cda62541afcc2fb420b356bfb60fce24a054",
       "size": 249736
     },
     {
       "path": "mods/veil-neoforge-1.21.1-4.3.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/veil-neoforge-1.21.1-4.3.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/veil-neoforge-1.21.1-4.3.1.jar",
       "sha1": "5eeb254482bc5cd5352509365ee1e2511fc975a4",
       "size": 3358353
     },
     {
       "path": "mods/webcam-neoforge-4.4.0-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/webcam-neoforge-4.4.0-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/webcam-neoforge-4.4.0-1.21.1.jar",
       "sha1": "d6c97965aa2e3500d46a7eb6d07b86dcfa085143",
       "size": 90908194
     },
     {
       "path": "mods/xaerominimap-neoforge-1.21.1-26.4.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/xaerominimap-neoforge-1.21.1-26.4.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/xaerominimap-neoforge-1.21.1-26.4.2.jar",
       "sha1": "21b3232e62dabcbb5bf28866481e8de2c0ccb780",
       "size": 2185409
     },
     {
       "path": "mods/xaerotrainmap-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/xaerotrainmap-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/xaerotrainmap-1.0.0.jar",
       "sha1": "4b9d3a53247b2f3977e32b246be5aeb131504eae",
       "size": 7646
     },
     {
       "path": "mods/xaeroworldmap-neoforge-1.21.1-1.44.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/xaeroworldmap-neoforge-1.21.1-1.44.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/xaeroworldmap-neoforge-1.21.1-1.44.2.jar",
       "sha1": "beea95c1a2ca78e1a6ca0a0ddc7770672101fb60",
       "size": 1418918
     },
     {
       "path": "mods/yamlconfig-9.0.0-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/yamlconfig-9.0.0-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/yamlconfig-9.0.0-neoforge.jar",
       "sha1": "b82f333604e8ced6777c752116dbe41b07e3cc4b",
       "size": 574977
     },
     {
       "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/GEN10s/skpcreate-pack/main/pack/mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
       "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
       "size": 1118651
     }
