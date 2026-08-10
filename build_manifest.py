@@ -81,7 +81,7 @@ def main():
     manifest = {
         "version": meta["version"],
         "minecraft_version": meta["minecraft_version"],
-        "neoforge_version": meta["neoforge_version"],
+        "fabric_loader_version": meta["fabric_loader_version"],
         "changelog": meta.get("changelog", ""),
         "files": sorted(files, key=lambda f: f["path"]),
     }
@@ -91,7 +91,7 @@ def main():
 
     print(f"Готово: {OUTPUT_FILE}")
     print(f"  Версия сборки: {manifest['version']}")
-    print(f"  Minecraft: {manifest['minecraft_version']}, NeoForge: {manifest['neoforge_version']}")
+    print(f"  Minecraft: {manifest['minecraft_version']}, Fabric: {manifest['fabric_loader_version']}")
     print(f"  Файлов в сборке: {len(files)}")
     print()
     print("Дальше: git add -A && git commit -m \"update pack\" && git push")

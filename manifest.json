@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "minecraft_version": "26.2",
-  "neoforge_version": "0.19.3",
-  "changelog": "Вторая версия сборки",
+  "fabric_loader_version": "0.19.3",
+  "changelog": "Переход на Fabric 26.2 и добавление текстурпаков",
   "files": [
     {
       "path": "mods/PlayerAnimationLibMerged-1.2.5+mc.26.2.jar",
@@ -111,6 +111,18 @@
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/resourcepacks/Mizuno's Hat Variants 1.2.zip",
       "sha1": "83e19b4a3ca1a05d4d4fb79201e6cb81ac55af61",
       "size": 90553
+    },
+    {
+      "path": "versions/26.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/versions/26.2.jar",
+      "sha1": "2dc72797acbc1b63fc16a11c4ac393605f453754",
+      "size": 39193383
+    },
+    {
+      "path": "versions/26.2.json",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/versions/26.2.json",
+      "sha1": "4b74f58f68a2baae3547d5a20274079f29cafc06",
+      "size": 51781
     }
   ]
 }
