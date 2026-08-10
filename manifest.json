@@ -113,16 +113,16 @@
       "size": 90553
     },
     {
-      "path": "versions/26.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/versions/26.2.jar",
+      "path": "versions/26.2/26.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/versions/26.2/26.2.jar",
       "sha1": "2dc72797acbc1b63fc16a11c4ac393605f453754",
       "size": 39193383
     },
     {
-      "path": "versions/26.2.json",
-      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/versions/26.2.json",
-      "sha1": "4b74f58f68a2baae3547d5a20274079f29cafc06",
-      "size": 51781
+      "path": "versions/26.2/26.2.json",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/versions/26.2/26.2.json",
+      "sha1": "7277866bd9a728032ac09413718fd259c1be76ed",
+      "size": 68492
     }
   ]
 }
