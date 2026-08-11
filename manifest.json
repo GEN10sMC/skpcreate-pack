@@ -11,6 +11,18 @@
       "size": 419286
     },
     {
+      "path": "mods/chat_heads-1.2.8-fabric-26.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/chat_heads-1.2.8-fabric-26.1.jar",
+      "sha1": "a320d713c60bb34d676c97aaadd8256acb9416da",
+      "size": 94568
+    },
+    {
+      "path": "mods/continuity-3.0.1+26.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/continuity-3.0.1+26.2.jar",
+      "sha1": "8fa8bc108e84158b0828a4aa59bf906d31676eec",
+      "size": 1040013
+    },
+    {
       "path": "mods/elytratrims-fabric-4.8.3+26.2.jar",
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/elytratrims-fabric-4.8.3+26.2.jar",
       "sha1": "2ff5d28e91d65395a95f7f8a45ba87b6ca5736f2",
@@ -33,6 +45,36 @@
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/fabric-language-kotlin-1.13.13+kotlin.2.4.10.jar",
       "sha1": "620cb137a9dc69ce86f3114f19d9eedab16366f5",
       "size": 8076363
+    },
+    {
+      "path": "mods/lambdynamiclights-4.12.2+26.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/lambdynamiclights-4.12.2+26.2.jar",
+      "sha1": "0667b3e1d203a54a0fcede02d97fc3b9f384711c",
+      "size": 1348440
+    },
+    {
+      "path": "mods/locator-heads-2.4.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/locator-heads-2.4.2.jar",
+      "sha1": "328230d24a17214ddfb6f8f6f27d824fe6c23706",
+      "size": 37388
+    },
+    {
+      "path": "mods/modmenu-20.0.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/modmenu-20.0.1.jar",
+      "sha1": "8562dee49eae1a6bdd14b026be1b300aedb5ce0f",
+      "size": 614002
+    },
+    {
+      "path": "mods/placeholder-api-3.1.0-beta.1+26.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/placeholder-api-3.1.0-beta.1+26.2.jar",
+      "sha1": "99b57ccc1d4323c4ef71887828dac25ce4ce2103",
+      "size": 254973
+    },
+    {
+      "path": "mods/skinlayers3d-fabric-1.11.2-mc26.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/skinlayers3d-fabric-1.11.2-mc26.2.jar",
+      "sha1": "7c8a66d009051bab26f7489e1edef8b3c64f7b0e",
+      "size": 1966389
     },
     {
       "path": "mods/sodium-fabric-0.9.1+mc26.2.jar",
@@ -71,28 +113,22 @@
       "size": 1121529
     },
     {
+      "path": "mods/zoomify-2.16.1+26.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/zoomify-2.16.1+26.2.jar",
+      "sha1": "3303552e44587bb10c1d1c91b038dc7ace0fa376",
+      "size": 562176
+    },
+    {
       "path": "resourcepacks/Almost Vanilla Potions.zip",
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/resourcepacks/Almost Vanilla Potions.zip",
       "sha1": "83265af87088c9cde2d1f8bf325be3db88d0b484",
       "size": 333587
     },
     {
-      "path": "resourcepacks/Deep Origins Overlays §8v2.0-b3a.zip",
-      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/resourcepacks/Deep Origins Overlays §8v2.0-b3a.zip",
-      "sha1": "dcefe55305b41a8a174320e5d7f20e50b451b6d7",
-      "size": 263216
-    },
-    {
       "path": "resourcepacks/EvenBetterEnchants_v3_1.21.5+.zip",
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/resourcepacks/EvenBetterEnchants_v3_1.21.5+.zip",
       "sha1": "903411efb598ede74f390d175ac012eb2f3d908f",
       "size": 175397
-    },
-    {
-      "path": "resourcepacks/FreshAnimations_v1.10.5.zip",
-      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/resourcepacks/FreshAnimations_v1.10.5.zip",
-      "sha1": "0d069c5583d1dd4591e55ec5ff6dd0905f3f8615",
-      "size": 645816
     },
     {
       "path": "resourcepacks/Icons v.1.13.4.zip",
