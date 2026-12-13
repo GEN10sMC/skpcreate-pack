@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
+  "version": "0.9.7",
   "minecraft_version": "26.4",
-  "fabric_loader_version": "0.19.3",
+  "fabric_loader_version": "0.20.1",
   "changelog": "Переход на Fabric 26.4 и добавление модов",
   "files": [
     {
@@ -147,18 +147,6 @@
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/resourcepacks/FreshAnimations_v1.11.2_26.1+.zip",
       "sha1": "8176a3c13963aac2adc1f12214ceabfc45127ab2",
       "size": 778725
-    },
-    {
-      "path": "versions/26.2/26.2.jar",
-      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/versions/26.2/26.2.jar",
-      "sha1": "2dc72797acbc1b63fc16a11c4ac393605f453754",
-      "size": 39193383
-    },
-    {
-      "path": "versions/26.2/26.2.json",
-      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/versions/26.2/26.2.json",
-      "sha1": "7277866bd9a728032ac09413718fd259c1be76ed",
-      "size": 68492
     }
   ]
 }
