@@ -65,6 +65,12 @@
       "size": 2247809
     },
     {
+      "path": "mods/enderscape-fabric-3.0.7+mc26.4.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/enderscape-fabric-3.0.7+mc26.4.jar",
+      "sha1": "0ed7de2ff08aaa1ca5427549ddf2d09bfa83c720",
+      "size": 104187879
+    },
+    {
       "path": "mods/entityculling-fabric-1.12.3-mc26.4.jar",
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/entityculling-fabric-1.12.3-mc26.4.jar",
       "sha1": "e4125a71ac38e06a85d3bef9e2dc0f18558dbebb",
@@ -89,10 +95,28 @@
       "size": 3346045
     },
     {
+      "path": "mods/lithostitched-2.0.8-fabric-26.4.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/lithostitched-2.0.8-fabric-26.4.jar",
+      "sha1": "f55295154a3327dd445da4c4db6ed1447efbb67a",
+      "size": 1058603
+    },
+    {
       "path": "mods/modmenu-22.0.0-rc.1.jar",
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/modmenu-22.0.0-rc.1.jar",
       "sha1": "d78afff988ee8d0a060485214e433d7b6e3fd486",
       "size": 897364
+    },
+    {
+      "path": "mods/nemos-backpacks-26.4-2.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/nemos-backpacks-26.4-2.1.jar",
+      "sha1": "9731718d8a2231b94ae8990bfdd95aaee6d853a8",
+      "size": 528997
+    },
+    {
+      "path": "mods/nemos-upgrade-templates-26.4-1.2.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/nemos-upgrade-templates-26.4-1.2.jar",
+      "sha1": "bbab110598780d1fcbdaeb59e24208f570a2e19b",
+      "size": 78784
     },
     {
       "path": "mods/placeholder-api-3.3.0+26.4.jar",
@@ -105,6 +129,12 @@
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/punchy-3.2c-fabric-26.4.jar",
       "sha1": "12244aa8f39758ac489a180ae5b6e7c367317812",
       "size": 4452016
+    },
+    {
+      "path": "mods/rrls-5.3.0+mc.26.4.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/rrls-5.3.0+mc.26.4.1.jar",
+      "sha1": "c3f5384a2f08c569cda4437e21826b70ec21d752",
+      "size": 116266
     },
     {
       "path": "mods/sodium-fabric-0.9.4+mc26.4.jar",
