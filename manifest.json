@@ -161,12 +161,6 @@
       "size": 148026
     },
     {
-      "path": "mods/voxy-0.2.21-beta-f1920e5.jar",
-      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/voxy-0.2.21-beta-f1920e5.jar",
-      "sha1": "93a2e3da765e237ef9fed0f87b151816cfec3e12",
-      "size": 16706755
-    },
-    {
       "path": "mods/yet_another_config_lib_v3-3.9.12+26.4-fabric.jar",
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/yet_another_config_lib_v3-3.9.12+26.4-fabric.jar",
       "sha1": "3b4039c9b0616a9d37b8fd3bcc3627566d82a995",
