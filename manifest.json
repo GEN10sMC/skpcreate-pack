@@ -95,6 +95,12 @@
       "size": 3346045
     },
     {
+      "path": "mods/knot-fabric-core-23.2.13.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/knot-fabric-core-23.2.13.jar",
+      "sha1": "ebb5dc21f774a260e29f76a3da913204584a12f7",
+      "size": 373524
+    },
+    {
       "path": "mods/lithostitched-2.0.8-fabric-26.4.jar",
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/lithostitched-2.0.8-fabric-26.4.jar",
       "sha1": "f55295154a3327dd445da4c4db6ed1447efbb67a",
@@ -143,6 +149,18 @@
       "size": 123124
     },
     {
+      "path": "mods/tinymobfarm-fabric-23.1.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/tinymobfarm-fabric-23.1.0.jar",
+      "sha1": "d51a3bcf94100ae574213c0d31dbb3af1779ddb6",
+      "size": 102347
+    },
+    {
+      "path": "mods/uilib-fabric-23.1.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/uilib-fabric-23.1.0.jar",
+      "sha1": "71450ddbdcf07c5ff0396fed3818955209e8600e",
+      "size": 103514
+    },
+    {
       "path": "mods/voicechat-fabric-2.6.28+26.4.jar",
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/voicechat-fabric-2.6.28+26.4.jar",
       "sha1": "c69c5674df876c6c91191f3f0e1f9715fdde0761",
@@ -155,16 +173,16 @@
       "size": 148026
     },
     {
+      "path": "mods/yamlconfig-fabric-23.1.0.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/yamlconfig-fabric-23.1.0.jar",
+      "sha1": "25a855837b4f2c180878b1fbfc1f00c51d9ea4ec",
+      "size": 1636577
+    },
+    {
       "path": "mods/yet_another_config_lib_v3-3.9.12+26.4-fabric.jar",
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/yet_another_config_lib_v3-3.9.12+26.4-fabric.jar",
       "sha1": "3b4039c9b0616a9d37b8fd3bcc3627566d82a995",
       "size": 1127546
-    },
-    {
-      "path": "resourcepacks/FreshAnimations_v1.11.2_26.1+.zip",
-      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/resourcepacks/FreshAnimations_v1.11.2_26.1+.zip",
-      "sha1": "8176a3c13963aac2adc1f12214ceabfc45127ab2",
-      "size": 778725
     }
   ]
 }
