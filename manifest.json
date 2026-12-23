@@ -101,6 +101,12 @@
       "size": 373524
     },
     {
+      "path": "mods/lambdynamiclights-4.14.1+26.4.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/lambdynamiclights-4.14.1+26.4.jar",
+      "sha1": "92a00d7d4c283525d4c872313c30081ade8a5f95",
+      "size": 1353027
+    },
+    {
       "path": "mods/lithostitched-2.0.8-fabric-26.4.jar",
       "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/lithostitched-2.0.8-fabric-26.4.jar",
       "sha1": "f55295154a3327dd445da4c4db6ed1447efbb67a",
