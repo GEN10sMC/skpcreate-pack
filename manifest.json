@@ -77,10 +77,10 @@
       "size": 1525850
     },
     {
-      "path": "mods/fabric-api-0.169.3+26.4.jar",
-      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/fabric-api-0.169.3+26.4.jar",
-      "sha1": "ede5bb9554c0e693211e94fd600bc047c40cc0f4",
-      "size": 1838436
+      "path": "mods/fabric-api-0.170.1+26.4.1.jar",
+      "url": "https://raw.githubusercontent.com/GEN10sMC/skpcreate-pack/main/pack/mods/fabric-api-0.170.1+26.4.1.jar",
+      "sha1": "d78a69488620b6a8b3cd890c750adc2ebd03b312",
+      "size": 1846734
     },
     {
       "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
